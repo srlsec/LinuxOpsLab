@@ -1,5 +1,3 @@
-LinuxOpsLab
-
 # LinuxOpsLab 🐧
 
 A practical collection of **Linux scripts, commands, notes, troubleshooting guides, and hands-on labs** for system administration, networking, security, and automation.
