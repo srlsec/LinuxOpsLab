@@ -32,11 +32,6 @@ sudo apt install linssid -y
 curl -sSL https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/systeminfo.sh | sudo bash
 ```
 
-### Dialup profile create 
-```
-wget https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/dialup-create.sh
-```
-
 ### Run DWService
 ```
 https://site009.dwservice.net/app/agent/4/installer/dwagent.sh
