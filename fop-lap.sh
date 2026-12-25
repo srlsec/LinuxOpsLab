@@ -18,7 +18,7 @@ curl -sSL https://raw.githubusercontent.com/srlsec/LinuxOpsLab/refs/heads/main/P
 curl -sSL https://raw.githubusercontent.com/srlsec/LinuxOpsLab/refs/heads/main/Package%20management/Scripts/teamviewer-install.sh | sed 's/\r$//' | bash
 curl -sSL https://raw.githubusercontent.com/srlsec/LinuxOpsLab/refs/heads/main/Package%20management/Scripts/wireguard-install.sh | sed 's/\r$//' | bash
 curl -sSL https://raw.githubusercontent.com/srlsec/LinuxOpsLab/refs/heads/main/Package%20management/Scripts/libreoffice.sh | sed 's/\r$//' | bash
-curl -sSL https://raw.githubusercontent.com/srlsec/LinuxOpsLab/refs/heads/main/net-permission.sh | sed 's/\r$//' | bash
+curl -sSL https://raw.githubusercontent.com/srlsec/LinuxOpsLab/refs/heads/main/Users%20%26%20permissions/Scripts/net-permission.sh | sed 's/\r$//' | bash
 curl -sSL https://raw.githubusercontent.com/srlsec/LinuxOpsLab/refs/heads/main/Package%20management/Scripts/brave-browser.sh | sed 's/\r$//' | bash
 
 # Create user with prompt
