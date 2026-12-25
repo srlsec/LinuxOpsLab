@@ -31,10 +31,7 @@ sudo apt install linssid -y
 ```
 curl -sSL https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/systeminfo.sh | sudo bash
 ```
-### Allow IP Change permission to users
-```
-wget https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/net-permission.sh
-```
+
 ### Dialup profile create 
 ```
 wget https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/dialup-create.sh
