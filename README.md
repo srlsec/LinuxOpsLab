@@ -8,7 +8,7 @@ A practical collection of **Linux scripts, commands, notes, troubleshooting guid
 
 It covers:
 
-* 🐧 Linux system administration
+* 🐧 System administration
 * 💻 Bash & shell scripting
 * 🌐 Networking
 * 🔐 Linux security
@@ -26,10 +26,6 @@ It covers:
 ```
 sudo apt install traceroute putty iputils-ping net-tools -y
 sudo apt install linssid -y 
-```
-### Check System Information
-```
-curl -sSL https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/systeminfo.sh | sudo bash
 ```
 
 ### Run DWService
