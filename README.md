@@ -22,6 +22,13 @@ It covers:
 * 🤖 Automation
 * 🧪 Practical labs
   
+## 📂 Contents
+
+* 📦 [Package management](Package%20management/README.md): install scripts for apps and tools
+* 🌐 [Networking](Networking/README.md): dial-up (PPPoE) setup
+* ⚙️ [System administration](System%20administration/README.md): system reports, hostname, lid suspend, AMD GPU
+* 👤 [Users & permissions](Users%20%26%20permissions/README.md): user management and IP change permission
+
 ### Install Basic Tools
 ```
 sudo apt install traceroute putty iputils-ping net-tools -y
