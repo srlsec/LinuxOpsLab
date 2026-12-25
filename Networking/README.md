@@ -1,4 +1,4 @@
 ### Dialup profile create 
 ```
-wget https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/dialup-create.sh
+wget https://raw.githubusercontent.com/srlsec/LinuxOpsLab/refs/heads/main/dialup-create.sh
 ```
