@@ -8,16 +8,16 @@ A practical collection of **Linux scripts, commands, notes, troubleshooting guid
 
 It covers:
 
-* 🐧 System administration
+* 🐧 [System administration](System%20administration/README.md)
 * 💻 Bash & shell scripting
-* 🌐 Networking
+* 🌐 [Networking](Networking/README.md)
 * 🔐 Linux security
-* 📦 Package management
+* 📦 [Package management](Package%20management/README.md)
 * ⚙️ System services & processes
 * 💾 Storage & filesystems
-* 👤 Users & permissions
+* 👤 [Users & permissions](Users%20%26%20permissions/README.md)
 * 🔑 SSH & remote administration
-* 🐳 Docker & containers
+* 🐳 [Docker & containers](Package%20management/README.md#install-docker)
 * 🔧 Troubleshooting
 * 🤖 Automation
 * 🧪 Practical labs
